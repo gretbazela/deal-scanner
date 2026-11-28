@@ -217,9 +217,36 @@ def first_word(title_n, words):
     return next((w for w in words or [] if has(title_n, w)), None)
 
 
+def blocked_word(title_n, words):
+    """Like first_word, but also catches plurals and possessives: "toddler" blocks "Toddlers",
+    "kids" blocks "Kids's" (which becomes "kidss" once the apostrophe is dropped)."""
+    return next((w for w in words or [] if has(title_n, w) or has(title_n, w + "s") or has(title_n, w + "ss")), None)
+
+
+def squashed_has(title_n, word):
+    """True if word shows up once the title's spaces are taken out (so "RetroX" still counts as "retro"),
+    but only when the match stays inside one title word or starts and ends on whole words.
+    That stops "short sleeve" (squashed to "shortsleeve") from counting as "shorts"."""
+    words = title_n.split()
+    squashed = "".join(words)
+    edges, pos = set(), 0
+    for w in words:
+        edges.add(pos)
+        pos += len(w)
+    edges.add(pos)
+    start = squashed.find(word)
+    while start != -1:
+        end = start + len(word)
+        inside_one = not any(start < e < end for e in edges)
+        if inside_one or (start in edges and end in edges):
+            return True
+        start = squashed.find(word, start + 1)
+    return False
+
+
 def title_problem(title_n, it, cfg):
     """Why a title is ruled out, in plain words, or None if it's fine."""
-    w = first_word(title_n, cfg["exclude_words"])
+    w = blocked_word(title_n, cfg["exclude_words"])
     if w:
         return f'blocked word "{w}"'
     w = first_word(title_n, it["skip"])
@@ -230,10 +257,9 @@ def title_problem(title_n, it, cfg):
         return f'damage word "{w}"'
     if LOOKALIKE.search(title_n):
         return "lookalike wording (like, vibe, similar)"
-    squashed = title_n.replace(" ", "")
     # a mixed brand lot item matches on must: and skip: only; its query words are just search text
     for word in ([] if it.get("mixed") else norm(it["query"]).split()):
-        if f" {word} " not in title_n and not (len(word) > 3 and word in squashed):
+        if f" {word} " not in title_n and not (len(word) > 3 and squashed_has(title_n, word)):
             return f'title missing "{word}"'
     for g in it["must"]:
         if not any_word(title_n, g):
@@ -298,7 +324,11 @@ def evaluate(listing, it, kind, cfg, now, why=None):
         if kind != "lot":
             return None
         named = [m for m in it["brand_items"] if has(tn, m["brand"])]
-        prices = [m["sold"].get(cond) for m in named]
+        # a brand only lends its price when the lot also fits that brand's own must: words, so
+        # "lot of OP swim trunks" is not valued at the OP corduroy price
+        # (singulars count here, since lot titles often say "Short Lot")
+        loose = lambda g: any(has(tn, w) or (w.endswith("s") and has(tn, w[:-1])) for w in g)
+        prices = [m["sold"].get(cond) if all(loose(g) for g in m["must"]) else None for m in named]
         # every brand named must have a price, or the lot can't be valued safely; then use the lowest
         resale = round(min(prices) * s["mixed_lot_factor"], 2) if named and all(prices) else None
         if not resale:

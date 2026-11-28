@@ -40,13 +40,15 @@ settings:
   lot_piece_factor: 0.8     # each piece in a lot is worth this share of a single
   max_lot_size: 20
   daily_call_budget: 4500   # eBay allows 5,000 searches a day; leave headroom
-  best_offer_discount: 0.20 # many sellers take up to 20% off a Best Offer; such listings alert if 80% of the price is under your max (0 turns it off)
+  best_offer_discount: 0.10 # assume a Best Offer gets about 10% off; such listings alert if 90% of the price is under your max (0 turns it off). Was 0.20 until 11/28/2026
   quiet_hours: {start: 23, end: 7, timezone: America/Los_Angeles}  # no phone alerts 11 PM to 7 AM; overnight deals are held and show at 7 AM (remove this line to turn off)
 
 # Skip any listing with these words in the title
-exclude_words: [women, womens, ladies, girls, kids, youth, boys, toddler, baby, infant,
+# Plurals and possessives are caught too: "toddler" also blocks "Toddlers", "kids" blocks "Kid's" and "Kids's".
+exclude_words: [women, womens, woman, ladies, lady, girls, girl, kids, kid, youth, boys, boy, toddler,
+  baby, infant, child, children, junior, juniors,
   replica, inspired, custom, reworked, mystery, dupe, similar to, look alike, lookalike,
-  unbranded, no brand]
+  unbranded, no brand, style, styled]
 
 # Skip listings that admit damage
 damage_words: [for parts, as is, damaged, stain, stained, stains, holes, ripped, torn, flawed, flaw, flaws]
@@ -60,7 +62,7 @@ groups:
       buyer_shipping: 6.50    # what you charge the buyer (you said $6 to $7)
       postage_out: 7.00       # your label cost for one pair
       promo_rate: 0.05        # you promote shorts at about 5%
-      target_profit: 10       # shorts clear $10 profit (chosen 11/24/2026); everything else stays at $20
+      target_profit: 15       # shorts must clear $15 profit (raised from $10 on 11/28/2026); everything else stays at $20
       # Lots ship as one parcel in a flat rate box. You said to assume $20 to $25 for the label; I used
       # the top of that range to stay cautious. A lot of 2 or 3 costs no more than the same pairs shipped
       # one by one, so small lots use the lower of this and your per pair cost.
@@ -107,8 +109,9 @@ items:
 
   - name: North Face Nuptse
     query: north face nuptse
-    must: [[jacket, puffer, 700]]
-    skip: [vest]
+    must: [[jacket, coat, parka, puffer]]
+    skip: [vest, bootie, booties, boot, boots, slipper, slippers, mule, mules, shoe, shoes,
+      bag, bags, crossbody, purse, tote, backpack, pouch, gloves, mitts, mittens, pillow, blanket]  # 11/28/2026: booties and bags were alerting at jacket prices
     typos: [north face nupste]
     sold: {used: 120, new: 157}  # Terapeak 11/24/2026: lower of average less 10% and median
 
@@ -119,13 +122,15 @@ items:
 
   - name: Barbour Bedale
     query: barbour bedale
-    must: [[jacket, wax, waxed]]
+    must: [[jacket, coat]]
+    skip: [liner, gilet, waistcoat, vest]  # 11/28/2026: a spare hood alerted; real jackets say jacket or coat
     typos: [barbor bedale]
     sold: {used: 166, new: 279}  # Terapeak 11/24/2026: lower of average less 10% and median
 
   - name: Barbour Beaufort
     query: barbour beaufort
-    must: [[jacket, wax, waxed]]
+    must: [[jacket, coat]]
+    skip: [liner, gilet, waistcoat, vest]  # 11/28/2026: a spare hood alerted; real jackets say jacket or coat
     typos: [barbor beaufort]
     sold: {used: 161, new: 293}  # Terapeak 11/24/2026: lower of average less 10% and median
 
@@ -149,13 +154,13 @@ items:
   - name: RRL jackets
     query: rrl jacket
     must: [[jacket, coat]]
-    skip: [bear, polo, jeans, shirt]
+    skip: [bear, polo, jeans, shirt, blazer, sport coat, sportcoat, suit, tuxedo, waistcoat, varvatos, woolrich]  # 11/28/2026: blazers and other brands tagged RRL were alerting
     typos: [double rl jacket, rrl coat, double rl coat]
     sold: {used: 199, new: 370}  # Terapeak 11/24/2026: 25th percentile, because jacket prices range from $200 to over $1,200
 
   - name: RRL shirts
     query: rrl shirt
-    skip: [bear, polo, tee, jeans, jacket]
+    skip: [bear, polo, tee, t shirt, tshirt, crewneck, jersey, jeans, jacket, varvatos, woolrich]  # 11/28/2026: T shirts and other brands tagged RRL were alerting
     typos: [double rl shirt, rrl flannel, rrl workshirt]
     sold: {used: 105, new: 192}  # Terapeak 11/24/2026: lower of average less 10% and median
 
@@ -174,6 +179,7 @@ items:
   - name: Girbaud jeans
     query: girbaud
     must: [[jeans, pants, shorts]]
+    skip: [shirt, tee, sweatshirt, hoodie, jacket, hat]  # 11/28/2026: "Girbaud Jeans" is also the brand label on shirts
     typos: [gerbaud]
     sold: {used: 40, new: 80}  # Terapeak 11/24/2026, last 90 days: lower of average less 10% and median
 
@@ -239,7 +245,8 @@ items:
     group: shorts
     brand: ocean pacific
     query: ocean pacific shorts
-    must: [[corduroy, cord, vintage, vtg, 80s]]
+    must: [[corduroy, cord, cords]]  # 11/28/2026: was any vintage OP, which sent swim trunks, cargos and shirts at the corduroy price
+    skip: [shirt, swim, trunks, board, boardshorts]
     typos: [op corduroy shorts]
     lots: true
     sold: {used: 43, new: }  # Terapeak 11/24/2026: average less 10%, sides under 20 sold left blank
@@ -273,6 +280,7 @@ items:
     brand: vilebrequin
     query: vilebrequin
     must: [[shorts, trunks, swim, boardshorts]]
+    skip: [bag, bags, pouch, towel, shirt]  # 11/28/2026: swim bags were alerting at swim short prices
     typos: [vilebrequim, vilbrequin]
     lots: true
     sold: {used: 42, new: 97}  # Terapeak 11/24/2026: average less 10%, sides under 20 sold left blank

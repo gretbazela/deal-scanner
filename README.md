@@ -66,6 +66,16 @@ Prices written on 11/24/2026 used the lower of "average less 10%" and the median
 
 Damage words: listings with flaw, flaws or flawed in the title are skipped (along with stain, holes, torn and the others in `damage_words:` in `buylist.yaml`). Whole words only, so "flawless" still alerts. A title saying "no flaws" is skipped too.
 
+**Better matching (11/28/2026).** About half of the first week's alerts were the wrong kind of item, priced as if they were the item on your list. These changes stop that:
+- Blocked words now catch plurals and possessives, so "toddler" also blocks "Toddlers", and "kids" blocks "Kid's" and "Kids's". Boy, girl, woman, lady, child, children and junior were added, and so were "style" and "styled" (for titles like "John Varvatos shirt (RRL Style)").
+- "Short sleeve" no longer counts as "shorts". The scanner still finds words written together (so "RetroX" counts as Retro X), but only when the match stays inside one word or covers whole words.
+- Vintage OP shorts must say corduroy, cord or cords, and swim trunks, board shorts and shirts are skipped. Before this, any vintage OP item got the $43 corduroy price.
+- Nuptse must say jacket, coat, parka or puffer, and booties, slippers, boots, bags, purses and the like are skipped.
+- Barbour Beaufort and Bedale must say jacket or coat (a spare hood got through before). Liners, gilets and vests are skipped.
+- RRL jackets skip blazers, sport coats and suits. RRL shirts skip T shirts, crewnecks and jersey tees. Both skip Varvatos and Woolrich, since sellers add "RRL" to other brands' titles.
+- Girbaud skips shirts, tees, sweatshirts, hoodies, jackets and hats ("Girbaud Jeans" is also the label on their shirts). Vilebrequin skips bags, pouches, towels and shirts.
+- In a mixed brand shorts lot, a brand only lends its price when the lot also fits that brand's own must words. So a lot of OP swim trunks is not valued at the OP corduroy price.
+
 RRL: the old combined RRL entry was replaced on 11/24/2026 by RRL jeans, RRL jackets and RRL shirts, each with its own Terapeak price. Jackets use the 25th percentile because prices run from about $200 to over $1,200. Titles with bear or polo are skipped, so Polo Ralph Lauren bear items never alert, and "Double RL" listings are found as the same item.
 
 Pants: James Perse, Taylor Stitch, Faherty and Outerknown pants were added on 11/24/2026 with your standard costs ($20 profit target, $10 label), not the shorts costs, using Terapeak averages less 10% (or the median if lower). The used sides are so low that the most you could pay is near zero, so mostly the new side will alert.
@@ -84,7 +94,7 @@ Shorts brands: on 11/24/2026 all shorts brands were switched on at their Terapea
 
 Misspellings: an item's `typos:` list is searched separately, about every 6th round, and a hit is treated as the correct name. On 11/24/2026 I added 12 more (for example nanopuff, nupste, tincloth, eric emmanuel) after checking that real listings use them. Each typo costs one extra search per 6 rounds, and the tool slows its rounds a little to stay under eBay's daily limit. Wrong category listings are already found, because searches never filter by category.
 
-Items without a sold price are switched off. With the default costs, anything selling under about **$38** can never make $20. Shorts use cheaper shipping and a **$10 profit target** (set in the `shorts` group), so check their numbers with `python buylist.py --group shorts`.
+Items without a sold price are switched off. With the default costs, anything selling under about **$38** can never make $20. Shorts use cheaper shipping and a **$15 profit target** (set in the `shorts` group, raised from $10 on 11/28/2026), so check their numbers with `python buylist.py --group shorts`.
 
 **Speed vs. coverage:** eBay allows about 5,000 searches a day. With 10 items on, each item is checked about every 5 minutes. With all 25, it's about every 12 minutes. Fewer, better items find deals faster.
 
@@ -105,7 +115,7 @@ groups:
       buyer_shipping: 6.50   # what you charge the buyer
       postage_out: 7.00      # your label cost
       promo_rate: 0.05       # promoted listing rate (0 if you don't promote)
-      target_profit: 10      # minimum profit for this group
+      target_profit: 15      # minimum profit for this group
       lot_postage_out: 25    # one label for a lot
       lot_buyer_shipping: 15 # what buyers pay for a lot
 
@@ -118,7 +128,7 @@ An item can also have its own `costs:` block. The order is: the item's own costs
 
 **Lots:** by default a lot is charged shipping and the per order fee for every piece, which is cautious. If you ship lots as one parcel, add `lot_buyer_shipping` (what you charge for the whole lot) and `lot_postage_out` (the one label) to the group. Then a lot is charged once, not once per pair. A small lot never costs more than its pairs shipped one by one, so a lot of 2 uses two single labels and only bigger lots use the full lot label. The shorts group uses a $25 label and $15 charged to the buyer for a lot.
 
-**Best Offer:** `best_offer_discount: 0.20` in `settings:` assumes sellers usually accept up to 20% off. A group or item can set its own, or 0 to turn it off. A Best Offer listing priced over your max still alerts when 80% of its price is under your max. The alert says **MAKE AN OFFER** with the amount, and the profit it shows is what you make if they accept. Listings without Best Offer are judged at their listed price as before. It applies to every item.
+**Best Offer:** `best_offer_discount: 0.10` in `settings:` assumes sellers usually accept about 10% off (it was 20% until 11/28/2026, which was too hopeful for listings only a day or two old). A group or item can set its own, or 0 to turn it off. A Best Offer listing priced over your max still alerts when 90% of its price is under your max. The alert says **MAKE AN OFFER** with the amount, and the profit it shows is what you make if they accept. Listings without Best Offer are judged at their listed price as before. It applies to every item.
 
 ### Lots
 
