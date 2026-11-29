@@ -284,6 +284,10 @@
    "price": 75.0,
    "t": 1795661257.535181
   },
+  "v1|900131119076|0": {
+   "price": 44.99,
+   "t": 1795932023.990018
+  },
   "v1|920184125189|0": {
    "price": 10.0,
    "t": 1795626636.586274
@@ -522,6 +526,10 @@
   "sms31305|patagonia down sweater kidss xxl blue down full zip puffer jacket": {
    "price": 62.0,
    "t": 1795818008.532985
+  },
+  "sophomoreyearvintage|vintage patagonia retro x jacket chocolate brown deep pile fleece full zip up xs": {
+   "price": 44.99,
+   "t": 1795932023.990018
   },
   "spurtling|patagonia nwt nano puff puffer jacket navy full zip quilted logo l 12 regular": {
    "price": 55.0,
@@ -2850,13 +2858,13 @@
     }
    },
    "Faherty pants": {
-    "checked": 514,
+    "checked": 515,
     "why": {
      "blocked word \"girls\"": 5,
      "blocked word \"women\"": 25,
      "blocked word \"womens\"": 128,
      "listed too long ago": 218,
-     "over your max once shipping and tax are added": 110,
+     "over your max once shipping and tax are added": 111,
      "title missing \"pants\"": 28
     }
    },
@@ -2892,7 +2900,7 @@
     }
    },
    "Girbaud jeans": {
-    "checked": 626,
+    "checked": 627,
     "why": {
      "blocked word \"boys\"": 5,
      "blocked word \"women\"": 10,
@@ -2903,7 +2911,7 @@
      "over your max once shipping and tax are added": 151,
      "passed every check": 1,
      "seller feedback too low": 15,
-     "title missing \"jeans\" or \"pants\" or \"shorts\"": 210
+     "title missing \"jeans\" or \"pants\" or \"shorts\"": 211
     }
    },
    "James Perse pants": {
@@ -2931,7 +2939,7 @@
     }
    },
    "Levi's vintage trucker jacket": {
-    "checked": 673,
+    "checked": 678,
     "why": {
      "blocked word \"boys\"": 2,
      "blocked word \"custom\"": 3,
@@ -2939,19 +2947,20 @@
      "blocked word \"ladies\"": 2,
      "blocked word \"women\"": 1,
      "blocked word \"womens\"": 11,
+     "damage word \"flaw\"": 1,
      "damage word \"flaws\"": 2,
      "damage word \"ripped\"": 3,
      "lookalike wording (like, vibe, similar)": 2,
-     "over your max once shipping and tax are added": 102,
+     "over your max once shipping and tax are added": 104,
      "seller feedback too low": 5,
      "title missing \"jacket\"": 11,
      "title missing \"levis\"": 33,
      "title missing \"trucker\"": 158,
-     "title missing \"vintage\" or \"vtg\" or \"usa\" or \"type iii\" or \"type 3\"": 336
+     "title missing \"vintage\" or \"vtg\" or \"usa\" or \"type iii\" or \"type 3\"": 338
     }
    },
    "Lululemon ABC pants": {
-    "checked": 1176,
+    "checked": 1182,
     "why": {
      "auction not ending soon": 20,
      "damage word \"damaged\"": 5,
@@ -2961,9 +2970,9 @@
      "listed too long ago": 272,
      "lot with no clear count": 25,
      "not a lot": 60,
-     "over your max once shipping and tax are added": 324,
+     "over your max once shipping and tax are added": 328,
      "seller feedback too low": 12,
-     "title missing \"abc\"": 239,
+     "title missing \"abc\"": 241,
      "title missing \"lululemon\"": 3,
      "title missing \"pants\"": 204
     }
@@ -3000,7 +3009,7 @@
     }
    },
    "North Face Denali": {
-    "checked": 626,
+    "checked": 632,
     "why": {
      "blocked word \"baby\"": 2,
      "blocked word \"boys\"": 47,
@@ -3008,11 +3017,11 @@
      "blocked word \"infant\"": 6,
      "blocked word \"kids\"": 10,
      "blocked word \"women\"": 13,
-     "blocked word \"womens\"": 232,
+     "blocked word \"womens\"": 235,
      "blocked word \"youth\"": 24,
      "damage word \"flaw\"": 1,
      "listed too long ago": 3,
-     "over your max once shipping and tax are added": 156,
+     "over your max once shipping and tax are added": 159,
      "seller feedback too low": 7,
      "title missing \"denali\"": 17,
      "title missing \"jacket\" or \"fleece\"": 7,
@@ -3020,7 +3029,7 @@
     }
    },
    "North Face Nuptse": {
-    "checked": 724,
+    "checked": 729,
     "why": {
      "blocked word \"baby\"": 73,
      "blocked word \"boys\"": 6,
@@ -3028,15 +3037,15 @@
      "blocked word \"infant\"": 2,
      "blocked word \"kids\"": 11,
      "blocked word \"women\"": 15,
-     "blocked word \"womens\"": 220,
+     "blocked word \"womens\"": 221,
      "blocked word \"youth\"": 14,
      "damage word \"flawed\"": 1,
      "listed too long ago": 42,
-     "over your max once shipping and tax are added": 41,
+     "over your max once shipping and tax are added": 43,
      "passed every check": 5,
-     "seller feedback too low": 22,
+     "seller feedback too low": 23,
      "skip word \"vest\"": 206,
-     "title missing \"jacket\" or \"puffer\" or \"700\"": 25,
+     "title missing \"jacket\" or \"puffer\" or \"700\"": 26,
      "title missing \"nuptse\"": 15
     }
    },
@@ -3058,7 +3067,7 @@
     }
    },
    "Patagonia Better Sweater": {
-    "checked": 881,
+    "checked": 884,
     "why": {
      "auction not ending soon": 5,
      "blocked word \"boys\"": 12,
@@ -3070,7 +3079,7 @@
      "listed too long ago": 25,
      "lot with no clear count": 20,
      "not a lot": 25,
-     "over your max once shipping and tax are added": 223,
+     "over your max once shipping and tax are added": 226,
      "seller feedback too low": 6,
      "skip word \"vest\"": 65,
      "title missing \"better\"": 5,
@@ -3078,10 +3087,10 @@
     }
    },
    "Patagonia Down Sweater": {
-    "checked": 571,
+    "checked": 575,
     "why": {
      "blocked word \"baby\"": 23,
-     "blocked word \"boys\"": 28,
+     "blocked word \"boys\"": 29,
      "blocked word \"girls\"": 71,
      "blocked word \"kids\"": 64,
      "blocked word \"toddler\"": 9,
@@ -3090,47 +3099,48 @@
      "listed too long ago": 9,
      "over your max once shipping and tax are added": 58,
      "seller feedback too low": 5,
-     "skip word \"vest\"": 75,
+     "skip word \"vest\"": 78,
      "title missing \"patagonia\"": 2,
      "title missing \"sweater\"": 40
     }
    },
    "Patagonia Nano Puff": {
-    "checked": 637,
+    "checked": 642,
     "why": {
      "blocked word \"baby\"": 9,
      "blocked word \"boys\"": 7,
      "blocked word \"girls\"": 12,
      "blocked word \"kids\"": 33,
      "blocked word \"women\"": 18,
-     "blocked word \"womens\"": 300,
+     "blocked word \"womens\"": 302,
      "damage word \"as is\"": 5,
      "listed too long ago": 3,
-     "over your max once shipping and tax are added": 92,
+     "over your max once shipping and tax are added": 93,
      "passed every check": 1,
      "seller feedback too low": 3,
-     "skip word \"vest\"": 138,
+     "skip word \"vest\"": 140,
      "title missing \"jacket\" or \"hoody\" or \"hoodie\"": 8,
      "title missing \"nano\"": 6,
      "title missing \"patagonia\"": 2
     }
    },
    "Patagonia Retro-X jacket": {
-    "checked": 596,
+    "checked": 601,
     "why": {
      "blocked word \"baby\"": 9,
      "blocked word \"girls\"": 28,
      "blocked word \"kids\"": 59,
      "blocked word \"ladies\"": 2,
-     "blocked word \"toddler\"": 15,
+     "blocked word \"toddler\"": 17,
      "blocked word \"women\"": 31,
      "blocked word \"womens\"": 207,
      "damage word \"holes\"": 5,
-     "listed too long ago": 25,
+     "listed too long ago": 26,
      "over your max once shipping and tax are added": 12,
+     "passed every check": 1,
      "seller feedback too low": 6,
      "skip word \"pullover\"": 8,
-     "skip word \"vest\"": 139,
+     "skip word \"vest\"": 140,
      "title missing \"jacket\" or \"fleece\"": 2,
      "title missing \"patagonia\"": 5,
      "title missing \"retro\"": 16,
@@ -3138,14 +3148,14 @@
     }
    },
    "Patagonia Synchilla Snap-T": {
-    "checked": 895,
+    "checked": 898,
     "why": {
      "blocked word \"baby\"": 3,
      "blocked word \"boys\"": 4,
      "blocked word \"girls\"": 44,
      "blocked word \"kids\"": 36,
      "blocked word \"women\"": 81,
-     "blocked word \"womens\"": 532,
+     "blocked word \"womens\"": 535,
      "blocked word \"youth\"": 3,
      "damage word \"flaws\"": 3,
      "over your max once shipping and tax are added": 108,
@@ -3156,23 +3166,23 @@
     }
    },
    "Pendleton Board Shirt": {
-    "checked": 649,
+    "checked": 652,
     "why": {
      "blocked word \"boys\"": 3,
      "blocked word \"womens\"": 15,
      "damage word \"flaw\"": 5,
      "damage word \"flaws\"": 4,
      "damage word \"holes\"": 10,
-     "listed too long ago": 81,
-     "over your max once shipping and tax are added": 145,
+     "listed too long ago": 82,
+     "over your max once shipping and tax are added": 146,
      "seller feedback too low": 5,
-     "title missing \"board\"": 284,
+     "title missing \"board\"": 285,
      "title missing \"pendleton\"": 90,
      "title missing \"shirt\"": 7
     }
    },
    "Peter Millar quarter zip": {
-    "checked": 821,
+    "checked": 824,
     "why": {
      "blocked word \"womens\"": 15,
      "damage word \"damaged\"": 3,
@@ -3180,11 +3190,11 @@
      "damage word \"flawed\"": 5,
      "listed too long ago": 40,
      "not a lot": 15,
-     "over your max once shipping and tax are added": 181,
+     "over your max once shipping and tax are added": 182,
      "seller feedback too low": 6,
      "title missing \"millar\"": 55,
      "title missing \"peter\"": 10,
-     "title missing \"quarter\"": 479,
+     "title missing \"quarter\"": 481,
      "title missing \"zip\"": 5
     }
    },
@@ -3267,7 +3277,7 @@
     }
    },
    "Vilebrequin swim shorts": {
-    "checked": 671,
+    "checked": 673,
     "why": {
      "blocked word \"boys\"": 47,
      "blocked word \"kids\"": 15,
@@ -3278,7 +3288,7 @@
      "not a lot": 10,
      "over your max once shipping and tax are added": 77,
      "seller feedback too low": 8,
-     "title missing \"shorts\" or \"trunks\" or \"swim\" or \"boardshorts\"": 255,
+     "title missing \"shorts\" or \"trunks\" or \"swim\" or \"boardshorts\"": 257,
      "title missing \"vilebrequin\"": 5
     }
    },
@@ -3306,13 +3316,13 @@
     }
    },
    "Vintage Patagonia Baggies": {
-    "checked": 746,
+    "checked": 747,
     "why": {
      "blocked word \"baby\"": 8,
      "blocked word \"boys\"": 20,
      "blocked word \"custom\"": 5,
      "blocked word \"girls\"": 31,
-     "blocked word \"kids\"": 44,
+     "blocked word \"kids\"": 45,
      "blocked word \"women\"": 9,
      "blocked word \"womens\"": 185,
      "blocked word \"youth\"": 11,
