@@ -4145,7 +4145,7 @@
     }
    },
    "Girbaud jeans": {
-    "checked": 220,
+    "checked": 221,
     "why": {
      "blocked word \"boys\"": 2,
      "blocked word \"women\"": 5,
@@ -4153,7 +4153,7 @@
      "listed too long ago": 51,
      "over your max once shipping and tax are added": 47,
      "seller feedback too low": 1,
-     "title missing \"jeans\" or \"pants\" or \"shorts\"": 91
+     "title missing \"jeans\" or \"pants\" or \"shorts\"": 92
     }
    },
    "James Perse pants": {
@@ -4182,7 +4182,7 @@
     }
    },
    "Levi's vintage trucker jacket": {
-    "checked": 212,
+    "checked": 214,
     "why": {
      "blocked word \"custom\"": 2,
      "blocked word \"women\"": 2,
@@ -4192,7 +4192,7 @@
      "title missing \"jacket\"": 4,
      "title missing \"levis\"": 4,
      "title missing \"trucker\"": 48,
-     "title missing \"vintage\" or \"vtg\" or \"usa\" or \"type iii\" or \"type 3\"": 95
+     "title missing \"vintage\" or \"vtg\" or \"usa\" or \"type iii\" or \"type 3\"": 97
     }
    },
    "Lululemon ABC pants": {
@@ -4236,9 +4236,9 @@
     }
    },
    "North Face Denali": {
-    "checked": 217,
+    "checked": 218,
     "why": {
-     "blocked word \"boys\"": 21,
+     "blocked word \"boys\"": 22,
      "blocked word \"girls\"": 19,
      "blocked word \"kids\"": 2,
      "blocked word \"women\"": 3,
@@ -4285,13 +4285,13 @@
     }
    },
    "Patagonia Better Sweater": {
-    "checked": 268,
+    "checked": 272,
     "why": {
      "auction not ending soon": 1,
      "blocked word \"boys\"": 1,
      "blocked word \"kids\"": 3,
      "blocked word \"women\"": 6,
-     "blocked word \"womens\"": 121,
+     "blocked word \"womens\"": 125,
      "blocked word \"youth\"": 5,
      "listed too long ago": 5,
      "lot with no clear count": 4,
@@ -4320,7 +4320,7 @@
     }
    },
    "Patagonia Nano Puff": {
-    "checked": 215,
+    "checked": 217,
     "why": {
      "blocked word \"baby\"": 2,
      "blocked word \"boys\"": 2,
@@ -4328,7 +4328,7 @@
      "blocked word \"kids\"": 21,
      "blocked word \"toddler\"": 1,
      "blocked word \"women\"": 9,
-     "blocked word \"womens\"": 92,
+     "blocked word \"womens\"": 94,
      "damage word \"as is\"": 1,
      "damage word \"flaw\"": 2,
      "over your max once shipping and tax are added": 30,
@@ -4359,14 +4359,14 @@
     }
    },
    "Patagonia Synchilla Snap-T": {
-    "checked": 265,
+    "checked": 267,
     "why": {
      "blocked word \"girls\"": 13,
      "blocked word \"kids\"": 11,
      "blocked word \"women\"": 13,
      "blocked word \"womens\"": 177,
      "blocked word \"youth\"": 2,
-     "over your max once shipping and tax are added": 26,
+     "over your max once shipping and tax are added": 28,
      "skip word \"vest\"": 2,
      "title missing \"snap\"": 8,
      "title missing \"synchilla\" or \"fleece\" or \"pullover\"": 2,
@@ -4374,7 +4374,7 @@
     }
    },
    "Pendleton Board Shirt": {
-    "checked": 228,
+    "checked": 229,
     "why": {
      "blocked word \"boys\"": 2,
      "blocked word \"women\"": 2,
@@ -4384,7 +4384,7 @@
      "listed too long ago": 5,
      "over your max once shipping and tax are added": 67,
      "seller feedback too low": 2,
-     "title missing \"board\"": 122,
+     "title missing \"board\"": 123,
      "title missing \"pendleton\"": 24
     }
    },
