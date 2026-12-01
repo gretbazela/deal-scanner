@@ -424,6 +424,10 @@
    "price": 22.0,
    "t": 1795979827.295476
   },
+  "v1|900137952895|0": {
+   "price": 35.0,
+   "t": 1796161501.619986
+  },
   "v1|920165047157|0": {
    "price": 14.0,
    "t": 1796052124.178527
@@ -578,6 +582,10 @@
   "forest_dr1153|john varvatos mens black gray plaid flannel shirt medium m rrl style": {
    "price": 15.99,
    "t": 1795586823.246952
+  },
+  "foxolot_fox|the north face mens nuptse tent mule iii 700 down slippers red grey size medium": {
+   "price": 35.0,
+   "t": 1796161501.619986
   },
   "ftrev|the north face nuptse crossbody bag brown black puffer purse": {
    "price": 31.99,
@@ -4925,7 +4933,7 @@
     }
    },
    "Levi's vintage trucker jacket": {
-    "checked": 399,
+    "checked": 400,
     "why": {
      "blocked word \"custom\"": 1,
      "blocked word \"women\"": 3,
@@ -4937,11 +4945,11 @@
      "title missing \"jacket\"": 4,
      "title missing \"levis\"": 15,
      "title missing \"trucker\"": 120,
-     "title missing \"vintage\" or \"vtg\" or \"usa\" or \"type iii\" or \"type 3\"": 185
+     "title missing \"vintage\" or \"vtg\" or \"usa\" or \"type iii\" or \"type 3\"": 186
     }
    },
    "Lululemon ABC pants": {
-    "checked": 740,
+    "checked": 744,
     "why": {
      "auction not ending soon": 6,
      "damage word \"as is\"": 2,
@@ -4951,10 +4959,10 @@
      "listed too long ago": 161,
      "lot with no clear count": 12,
      "not a lot": 39,
-     "over your max once shipping and tax are added": 206,
+     "over your max once shipping and tax are added": 207,
      "seller feedback too low": 7,
-     "title missing \"abc\"": 169,
-     "title missing \"pants\"": 124
+     "title missing \"abc\"": 170,
+     "title missing \"pants\"": 126
     }
    },
    "Lululemon Navigation down vest": {
@@ -4987,22 +4995,22 @@
     }
    },
    "North Face Denali": {
-    "checked": 360,
+    "checked": 364,
     "why": {
      "blocked word \"boys\"": 19,
      "blocked word \"girls\"": 44,
      "blocked word \"kids\"": 5,
      "blocked word \"women\"": 8,
-     "blocked word \"womens\"": 117,
+     "blocked word \"womens\"": 120,
      "blocked word \"youth\"": 5,
-     "over your max once shipping and tax are added": 72,
+     "over your max once shipping and tax are added": 73,
      "title missing \"denali\"": 8,
      "title missing \"jacket\" or \"fleece\"": 5,
      "title missing \"north\"": 77
     }
    },
    "North Face Nuptse": {
-    "checked": 418,
+    "checked": 419,
     "why": {
      "blocked word \"baby\"": 21,
      "blocked word \"boys\"": 5,
@@ -5015,7 +5023,7 @@
      "damage word \"flaws\"": 1,
      "listed too long ago": 26,
      "over your max once shipping and tax are added": 35,
-     "passed every check": 1,
+     "passed every check": 2,
      "seller feedback too low": 13,
      "skip word \"vest\"": 115,
      "title missing \"jacket\" or \"puffer\" or \"700\"": 17,
@@ -5039,7 +5047,7 @@
     }
    },
    "Patagonia Better Sweater": {
-    "checked": 537,
+    "checked": 538,
     "why": {
      "auction not ending soon": 2,
      "blocked word \"boys\"": 6,
@@ -5047,7 +5055,7 @@
      "blocked word \"kids\"": 5,
      "blocked word \"toddler\"": 2,
      "blocked word \"women\"": 27,
-     "blocked word \"womens\"": 274,
+     "blocked word \"womens\"": 275,
      "blocked word \"youth\"": 3,
      "damage word \"flaw\"": 1,
      "listed too long ago": 15,
@@ -5060,7 +5068,7 @@
     }
    },
    "Patagonia Down Sweater": {
-    "checked": 352,
+    "checked": 353,
     "why": {
      "blocked word \"baby\"": 25,
      "blocked word \"boys\"": 11,
@@ -5070,7 +5078,7 @@
      "blocked word \"toddler\"": 16,
      "blocked word \"women\"": 6,
      "blocked word \"womens\"": 92,
-     "over your max once shipping and tax are added": 36,
+     "over your max once shipping and tax are added": 37,
      "skip word \"vest\"": 64,
      "title missing \"down\"": 8,
      "title missing \"patagonia\"": 1,
@@ -5078,12 +5086,12 @@
     }
    },
    "Patagonia Nano Puff": {
-    "checked": 399,
+    "checked": 401,
     "why": {
      "blocked word \"girls\"": 5,
      "blocked word \"kids\"": 37,
      "blocked word \"women\"": 14,
-     "blocked word \"womens\"": 186,
+     "blocked word \"womens\"": 188,
      "damage word \"flaws\"": 3,
      "over your max once shipping and tax are added": 64,
      "seller feedback too low": 3,
@@ -5114,7 +5122,7 @@
     }
    },
    "Patagonia Synchilla Snap-T": {
-    "checked": 538,
+    "checked": 543,
     "why": {
      "blocked word \"baby\"": 3,
      "blocked word \"boys\"": 2,
@@ -5122,9 +5130,9 @@
      "blocked word \"kids\"": 30,
      "blocked word \"toddler\"": 5,
      "blocked word \"women\"": 40,
-     "blocked word \"womens\"": 319,
+     "blocked word \"womens\"": 323,
      "blocked word \"youth\"": 1,
-     "over your max once shipping and tax are added": 57,
+     "over your max once shipping and tax are added": 58,
      "seller feedback too low": 4,
      "skip word \"vest\"": 4,
      "title missing \"patagonia\"": 2,
@@ -5147,7 +5155,7 @@
     }
    },
    "Peter Millar quarter zip": {
-    "checked": 496,
+    "checked": 497,
     "why": {
      "blocked word \"womens\"": 12,
      "damage word \"flaw\"": 3,
@@ -5160,12 +5168,12 @@
      "over your max once shipping and tax are added": 122,
      "title missing \"millar\"": 36,
      "title missing \"peter\"": 6,
-     "title missing \"quarter\"": 271,
+     "title missing \"quarter\"": 272,
      "title missing \"zip\"": 3
     }
    },
    "RRL jackets": {
-    "checked": 568,
+    "checked": 569,
     "why": {
      "blocked word \"inspired\"": 3,
      "blocked word \"women\"": 9,
@@ -5179,7 +5187,7 @@
      "skip word \"polo\"": 256,
      "skip word \"shirt\"": 41,
      "title missing \"jacket\"": 79,
-     "title missing \"rrl\"": 54
+     "title missing \"rrl\"": 55
     }
    },
    "RRL jeans": {
@@ -5200,7 +5208,7 @@
     }
    },
    "RRL shirts": {
-    "checked": 710,
+    "checked": 711,
     "why": {
      "blocked word \"boys\"": 3,
      "blocked word \"custom\"": 9,
@@ -5215,7 +5223,7 @@
      "skip word \"polo\"": 138,
      "skip word \"tee\"": 13,
      "title missing \"rrl\"": 50,
-     "title missing \"shirt\"": 47
+     "title missing \"shirt\"": 48
     }
    },
    "Taylor Stitch pants": {
