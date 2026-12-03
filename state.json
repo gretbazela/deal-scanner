@@ -436,6 +436,10 @@
    "price": 65.0,
    "t": 1796329005.257885
   },
+  "v1|820432032782|0": {
+   "price": 65.0,
+   "t": 1796331034.227607
+  },
   "v1|840165659495|0": {
    "price": 31.35,
    "t": 1795708624.971653
@@ -1014,6 +1018,10 @@
   "novavaulttt|rrl co classic fit blue white plaid cotton button down dress shirt size 18": {
    "price": 65.0,
    "t": 1796329005.257885
+  },
+  "novavaulttt|rrl co classic fit blue white striped collar dress shirt size 15 5 m": {
+   "price": 65.0,
+   "t": 1796331034.227607
   },
   "old_timer_clothing|rrl camo brush stroke riley unlined field jacket xl": {
    "price": 299.0,
@@ -6359,14 +6367,14 @@
     }
    },
    "Levi's vintage trucker jacket": {
-    "checked": 391,
+    "checked": 393,
     "why": {
      "blocked word \"custom\"": 3,
      "blocked word \"toddler\"": 3,
      "blocked word \"womens\"": 3,
      "blocked word \"youth\"": 2,
      "damage word \"stained\"": 2,
-     "over your max once shipping and tax are added": 49,
+     "over your max once shipping and tax are added": 51,
      "seller feedback too low": 2,
      "title missing \"jacket\"": 9,
      "title missing \"levis\"": 12,
@@ -6375,7 +6383,7 @@
     }
    },
    "Lululemon ABC pants": {
-    "checked": 700,
+    "checked": 702,
     "why": {
      "auction not ending soon": 9,
      "damage word \"damaged\"": 3,
@@ -6383,9 +6391,9 @@
      "listed too long ago": 161,
      "lot with no clear count": 12,
      "not a lot": 39,
-     "over your max once shipping and tax are added": 206,
+     "over your max once shipping and tax are added": 207,
      "seller feedback too low": 6,
-     "title missing \"abc\"": 137,
+     "title missing \"abc\"": 138,
      "title missing \"lululemon\"": 3,
      "title missing \"pants\"": 116
     }
@@ -6471,20 +6479,20 @@
     }
    },
    "Patagonia Better Sweater": {
-    "checked": 529,
+    "checked": 533,
     "why": {
      "blocked word \"boys\"": 5,
      "blocked word \"girls\"": 5,
      "blocked word \"kids\"": 7,
      "blocked word \"ladies\"": 2,
      "blocked word \"women\"": 20,
-     "blocked word \"womens\"": 279,
+     "blocked word \"womens\"": 282,
      "blocked word \"youth\"": 9,
      "damage word \"flaw\"": 2,
      "listed too long ago": 12,
      "lot with no clear count": 9,
      "not a lot": 15,
-     "over your max once shipping and tax are added": 113,
+     "over your max once shipping and tax are added": 114,
      "seller feedback too low": 2,
      "skip word \"vest\"": 37,
      "title missing \"better\"": 9,
@@ -6511,15 +6519,15 @@
     }
    },
    "Patagonia Nano Puff": {
-    "checked": 360,
+    "checked": 363,
     "why": {
      "blocked word \"baby\"": 4,
      "blocked word \"boys\"": 5,
      "blocked word \"girls\"": 8,
      "blocked word \"kids\"": 25,
      "blocked word \"women\"": 15,
-     "blocked word \"womens\"": 186,
-     "over your max once shipping and tax are added": 40,
+     "blocked word \"womens\"": 188,
+     "over your max once shipping and tax are added": 41,
      "skip word \"vest\"": 76,
      "title missing \"nano\"": 1
     }
@@ -6547,7 +6555,7 @@
     }
    },
    "Patagonia Synchilla Snap-T": {
-    "checked": 552,
+    "checked": 553,
     "why": {
      "blocked word \"baby\"": 2,
      "blocked word \"boys\"": 7,
@@ -6555,7 +6563,7 @@
      "blocked word \"kids\"": 36,
      "blocked word \"toddler\"": 1,
      "blocked word \"women\"": 41,
-     "blocked word \"womens\"": 319,
+     "blocked word \"womens\"": 320,
      "over your max once shipping and tax are added": 73,
      "skip word \"vest\"": 2,
      "title missing \"patagonia\"": 2,
@@ -6632,14 +6640,14 @@
     }
    },
    "RRL shirts": {
-    "checked": 708,
+    "checked": 709,
     "why": {
      "blocked word \"boys\"": 3,
      "blocked word \"custom\"": 13,
      "blocked word \"womens\"": 27,
      "listed too long ago": 326,
      "over your max once shipping and tax are added": 69,
-     "passed every check": 3,
+     "passed every check": 4,
      "seller feedback too low": 17,
      "skip word \"polo\"": 167,
      "skip word \"tee\"": 9,
@@ -6674,7 +6682,7 @@
     }
    },
    "Vilebrequin swim shorts": {
-    "checked": 400,
+    "checked": 401,
     "why": {
      "blocked word \"boys\"": 32,
      "blocked word \"kids\"": 10,
@@ -6682,7 +6690,7 @@
      "listed too long ago": 106,
      "lookalike wording (like, vibe, similar)": 3,
      "not a lot": 6,
-     "over your max once shipping and tax are added": 53,
+     "over your max once shipping and tax are added": 54,
      "seller feedback too low": 9,
      "title missing \"shorts\" or \"trunks\" or \"swim\" or \"boardshorts\"": 172,
      "title missing \"vilebrequin\"": 6
