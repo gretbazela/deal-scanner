@@ -24,18 +24,18 @@ Max buy = most you can pay for the item (before shipping and tax) and still make
 | Flint & Tinder waxed jacket | yes | $20 | $141 | $78 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=flint+and+tinder+jacket) |
 | Diesel Zatiny jeans | yes | $20 | $65 | $20 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=diesel+zatiny) |
 | Lululemon Navigation down vest | yes | $20 | $65 | $20 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=lululemon+down+vest) |
-| James Perse shorts | yes | $10 | $28 | $3 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=james+perse+shorts) |
-| Taylor Stitch shorts | yes | $10 | $27 | $2 | $36 | $9 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=taylor+stitch+shorts) |
-| Faherty shorts | yes | $10 | $19 | $-4 | $34 | $7 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=faherty+shorts) |
-| Outerknown shorts | yes | $10 | $22 | $-2 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=outerknown+shorts) |
-| Vintage Patagonia Baggies | yes | $10 | $38 | $10 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=patagonia+baggies) |
-| Vintage Ocean Pacific corduroy shorts | yes | $10 | $43 | $14 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=ocean+pacific+shorts) |
-| Vintage Quiksilver shorts | yes | $10 | $21 | $-2 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=quiksilver+shorts) |
-| Eric Emanuel shorts | yes | $10 | $35 | $8 | $68 | $33 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=eric+emanuel+shorts) |
-| Birdwell board shorts | yes | $10 | $35 | $8 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=birdwell) |
-| Vilebrequin swim shorts | yes | $10 | $42 | $13 | $97 | $55 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=vilebrequin) |
+| James Perse shorts | yes | $15 | $28 | $-2 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=james+perse+shorts) |
+| Taylor Stitch shorts | yes | $15 | $27 | $-2 | $36 | $4 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=taylor+stitch+shorts) |
+| Faherty shorts | yes | $15 | $19 | $-9 | $34 | $3 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=faherty+shorts) |
+| Outerknown shorts | yes | $15 | $22 | $-6 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=outerknown+shorts) |
+| Vintage Patagonia Baggies | yes | $15 | $38 | $6 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=patagonia+baggies) |
+| Vintage Ocean Pacific corduroy shorts | yes | $15 | $43 | $10 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=ocean+pacific+shorts) |
+| Vintage Quiksilver shorts | yes | $15 | $21 | $-7 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=quiksilver+shorts) |
+| Eric Emanuel shorts | yes | $15 | $35 | $4 | $68 | $28 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=eric+emanuel+shorts) |
+| Birdwell board shorts | yes | $15 | $35 | $4 | - | - | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=birdwell) |
+| Vilebrequin swim shorts | yes | $15 | $42 | $9 | $97 | $50 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=vilebrequin) |
 | James Perse pants | yes | $20 | $32 | $-4 | $78 | $30 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=james+perse+pants) |
 | Taylor Stitch pants | yes | $20 | $39 | $1 | $57 | $14 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=taylor+stitch+pants) |
 | Faherty pants | yes | $20 | $24 | $-11 | $61 | $17 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=faherty+pants) |
 | Outerknown pants | yes | $20 | $22 | $-12 | $41 | $2 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=outerknown+pants) |
-| Mixed brand shorts lots | yes | $10 | $43 | $14 | $97 | $55 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=mens+shorts) |
+| Mixed brand shorts lots | yes | $15 | $43 | $10 | $97 | $50 | [sold 90 days](https://www.ebay.com/sh/research?marketplace=EBAY-US&tabName=SOLD&dayRange=90&keywords=mens+shorts) |
