@@ -163,7 +163,7 @@ def test_item_costs_reach_the_alert_math():
 
 def test_real_buylist_costs():
     shorts = [i for i in CFG["items"] if i.get("group") == "shorts"]
-    assert shorts and all(i["s"]["target_profit"] == 10 and i["s"]["postage_out"] == 7 for i in shorts)
+    assert shorts and all(i["s"]["target_profit"] == 15 and i["s"]["postage_out"] == 7 for i in shorts)
     others = [i for i in CFG["items"] if i.get("group") != "shorts"]
     assert others and all(i["s"]["target_profit"] == 20 and i["s"]["postage_out"] == 10 for i in others)
     assert not any("stussy" in i["name"].lower() for i in CFG["items"])  # cut: only 9 sold in 90 days
@@ -173,9 +173,9 @@ def test_eric_emanuel_new_uses_terapeak_price_and_shorts_costs():
     it = next(i for i in CFG["items"] if i["name"] == "Eric Emanuel shorts")
     assert it["sold"] == {"used": 35.0, "new": 68.0}
     cap = h.max_price(68, 7, it["s"])
-    assert 32 < cap < 34, cap  # about $33 before shipping and tax at a $10 target
+    assert 27 < cap < 30, cap  # about $28 before shipping and tax at a $15 target
     d = h.evaluate(listing("Eric Emanuel EE Basic Shorts Mens L NWT", cap - 1, ship=7, cond="New with tags"), it, "bin", CFG, NOW)
-    assert d and d["profit"] >= 10
+    assert d and d["profit"] >= 15
     assert h.evaluate(listing("Eric Emanuel EE Basic Shorts Mens L NWT", cap + 1, ship=7, cond="New with tags"), it, "bin", CFG, NOW) is None
 
 
@@ -191,7 +191,7 @@ def mixed_cfg(prices):
 def test_mixed_lot_uses_the_lowest_named_brand():
     cfg, mx = mixed_cfg({"Birdwell board shorts": {"used": 35}, "Vintage Patagonia Baggies": {"used": 37}})
     assert mx["sold"] == {"used": 37.0}
-    d = h.evaluate(listing("Lot of 8 men's board shorts Patagonia Birdwell", 60, ship=15), mx, "lot", cfg, NOW)
+    d = h.evaluate(listing("Lot of 8 men's vintage board shorts Patagonia Birdwell", 60, ship=15), mx, "lot", cfg, NOW)
     assert d and d["count"] == 8 and d["per_piece"] == round(35 * 0.9 * mx["s"]["lot_piece_factor"], 2), d  # lowest of the two, less the 10% mixed lot haircut
 
 
@@ -254,7 +254,7 @@ def test_best_offer_widens_the_search_price_cap():
 
 
 def test_best_offer_applies_to_every_item():
-    assert CFG["items"] and all(i["s"]["best_offer_discount"] == 0.20 for i in CFG["items"])
+    assert CFG["items"] and all(i["s"]["best_offer_discount"] == 0.10 for i in CFG["items"])
 
 
 def test_shorts_lots_charge_buyers_15():
@@ -475,6 +475,65 @@ def test_feedback_polling_counts_taps_and_publish_is_off_outside_github():
     os_env = __import__("os").environ
     os_env.pop("GITHUB_ACTIONS", None)
     assert h.publish({}, "test") is False  # does nothing off GitHub
+
+
+def real(name):
+    return next(i for i in CFG["items"] if i["name"] == name)
+
+
+def test_short_sleeve_is_not_shorts():
+    tn = h.norm("OP Ocean Pacific Short Sleeve Button Shirt Men's L Corduroy")
+    assert not h.squashed_has(tn, "shorts")
+    assert h.squashed_has(h.norm("Patagonia RetroX Fleece Jacket"), "retro")  # joined words still count
+    it = real("Mixed brand shorts lots")
+    assert h.title_problem(h.norm("Lot of 3 Birdwell Short Sleeve Shirts"), it, CFG)
+
+
+def test_kids_and_women_block_catches_plurals_and_possessives():
+    it = real("Patagonia Down Sweater")
+    for bad in ("Patagonia Down Sweater Kids's XXL Blue", "Patagonia Down Sweater Toddlers 3T",
+                "Patagonia Boy Down Sweater Jacket XL 14", "Patagonia Woman's Down Sweater",
+                "Patagonia Kid's Down Sweater", "Patagonia Down Sweater (Arc'teryx Style)"):
+        assert h.title_problem(h.norm(bad), it, CFG), bad
+    assert h.title_problem(h.norm("Patagonia Down Sweater Jacket Mens L Black"), it, CFG) is None
+
+
+def test_this_weeks_wrong_kinds_of_items_are_skipped():
+    bad = {
+        "North Face Nuptse": ["The North Face Nuptse 700 Down Puffer Winter Snow Booties Green Men's 9",
+                              "The North Face Nuptse Crossbody  Bag - Brown Black Puffer Purse",
+                              "North Face 700 Down Puffer Nuptse Booties 10-11.5 Large Insulated Tent Slippers"],
+        "Vintage Ocean Pacific corduroy shorts": ["OP Ocean Pacific Men's 38 Swim Trunks Board Shorts Drawstring vintage",
+                                                  "Ocean Pacific Cargo Shorts Mens 34 Wheat Tan Cotton VTG y2k",
+                                                  "VINTAGE OP Ocean Pacific Mens Size 2XL Plaid Short Sleeve Shirt"],
+        "Vilebrequin swim shorts": ["Set of Two (2) VILEBREQUIN SWIM DRAWSTRING BAGS FOR TRUNKS/SUITS"],
+        "Girbaud jeans": ["MARITHE + FRANCOIS GIRBAUD Jeans Black Long Sleeve Graphic T Shirt XXXL"],
+        "Barbour Beaufort": ["BARBOUR - WAX COTTON HOOD - NAVY - NEW OLD STOCK - FOR BEAUFORT, BEDALE, ETC"],
+        "RRL jackets": ["RRL Ralph Lauren Blazer Mens 50R Gray 100% Wool Suit Jacket Sport Coat",
+                        "Vintage 80s Woolrich Navajo Southwestern Jacket Medium Made In The USA RRL"],
+        "RRL shirts": ["John Varvatos Men's Black Gray Plaid Flannel Shirt Medium M (RRL Style)",
+                       "RRL Western Graphic Logo Crewneck T-Shirt Green XL Cotton Hemp Jersey"],
+    }
+    for name, titles in bad.items():
+        for t in titles:
+            assert h.title_problem(h.norm(t), real(name), CFG), (name, t)
+    good = {
+        "North Face Nuptse": "The North Face 1996 Retro Nuptse Down Puffer Jacket Black Mens L",
+        "Vintage Ocean Pacific corduroy shorts": "Vintage Ocean Pacific OP Corduroy Shorts 40 Tan Surf",
+        "Barbour Beaufort": "Barbour Beaufort Men's Waxed Jacket Size 38 Blue Made In England",
+        "RRL jackets": "RRL Ralph Lauren Striped Twill Utility Jacket Brown Size M",
+        "RRL shirts": "RRL Double RL Ralph Lauren Plaid Madras Button Shirt Workwear XS",
+        "Girbaud jeans": "Vintage Marithe Francois Girbaud Baggy Jeans 34x32",
+    }
+    for name, t in good.items():
+        assert h.title_problem(h.norm(t), real(name), CFG) is None, (name, t)
+
+
+def test_mixed_lot_needs_the_brands_own_words():
+    mx = real("Mixed brand shorts lots")
+    # Ocean Pacific is priced as corduroy shorts only, so a lot of OP swim trunks is not valued
+    assert h.evaluate(listing("Lot of 2 Mens Ocean Pacific Swim Trunks Shorts S Green Red", 10, ship=7), mx, "lot", CFG, NOW) is None
+    assert h.evaluate(listing("Lot of 2 Mens Ocean Pacific Corduroy Shorts 34", 10, ship=7), mx, "lot", CFG, NOW)
 
 
 if __name__ == "__main__":
